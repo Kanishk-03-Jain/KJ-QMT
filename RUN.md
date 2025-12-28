@@ -9,14 +9,14 @@
 Open a terminal and run:
 
 ```bash
-cd "/Users/kanishkjain/New Volume/Qualitas"
+cd "/Users/kanishkjain/New Volume/KJ-QMT"
 python -m api_server.api_main
 ```
 
 Or using uvicorn directly:
 
 ```bash
-cd "/Users/kanishkjain/New Volume/Qualitas"
+cd "/Users/kanishkjain/New Volume/KJ-QMT"
 uvicorn api_server.api_main:app --reload --host 127.0.0.1 --port 8000
 ```
 
@@ -27,7 +27,7 @@ The backend will be available at: `http://127.0.0.1:8000`
 Open a **new terminal** and run:
 
 ```bash
-cd "/Users/kanishkjain/New Volume/Qualitas/frontend"
+cd "/Users/kanishkjain/New Volume/KJ-QMT/frontend"
 npm install  # Only needed first time
 npm run dev
 ```
@@ -48,7 +48,7 @@ The frontend will be available at: `http://localhost:5173`
 Run the main analyzer script:
 
 ```bash
-cd "/Users/kanishkjain/New Volume/Qualitas"
+cd "/Users/kanishkjain/New Volume/KJ-QMT"
 python code_analyzer.py
 ```
 
@@ -64,7 +64,7 @@ Follow the interactive prompts to:
 Run the Streamlit app:
 
 ```bash
-cd "/Users/kanishkjain/New Volume/Qualitas"
+cd "/Users/kanishkjain/New Volume/KJ-QMT"
 streamlit run streamlit_app.py
 ```
 
@@ -123,7 +123,7 @@ VITE_API_BASE=http://127.0.0.1:8000
 If you get import errors, make sure you're running from the project root:
 
 ```bash
-cd "/Users/kanishkjain/New Volume/Qualitas"
+cd "/Users/kanishkjain/New Volume/KJ-QMT"
 ```
 
 ### Port Already in Use
@@ -159,13 +159,13 @@ curl -X POST "http://127.0.0.1:8000/api/analyze/" \
 
 1. **Start Backend** (Terminal 1):
    ```bash
-   cd "/Users/kanishkjain/New Volume/Qualitas"
+   cd "/Users/kanishkjain/New Volume/KJ-QMT"
    uvicorn api_server.api_main:app --reload
    ```
 
 2. **Start Frontend** (Terminal 2):
    ```bash
-   cd "/Users/kanishkjain/New Volume/Qualitas/frontend"
+   cd "/Users/kanishkjain/New Volume/KJ-QMT/frontend"
    npm run dev
    ```
 

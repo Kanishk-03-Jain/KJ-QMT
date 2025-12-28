@@ -3,7 +3,7 @@ import sys
 import streamlit as st
 
 CURRENT_DIR = os.path.dirname(os.path.abspath(__file__))
-PROJECT_ROOT = os.path.abspath(os.path.join(CURRENT_DIR, "Qualitas"))
+PROJECT_ROOT = os.path.abspath(os.path.join(CURRENT_DIR, "KJ-QMT"))
 if PROJECT_ROOT not in sys.path:
     sys.path.append(PROJECT_ROOT)
 

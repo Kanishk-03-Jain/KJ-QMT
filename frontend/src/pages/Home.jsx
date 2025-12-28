@@ -17,14 +17,14 @@ const Home = () => {
       desc: "Run and visualize your project’s unit and integration test reports.",
       icon: "🧪",
       color: "from-green-500 to-emerald-500",
-      path: "/testing",
+      path: "/commingsoon",
     },
     {
       title: "Quality Insights",
       desc: "Get deep insights into maintainability and overall code quality health.",
       icon: "⚙️",
       color: "from-purple-500 to-pink-500",
-      path: "/quality",
+      path: "/commingsoon",
     },
   ];
 
