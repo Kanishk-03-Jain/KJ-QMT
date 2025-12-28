@@ -127,14 +127,14 @@ const getReportPath = () => {
 };
 
 return (
-    <div className="bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-10 w-full max-w-2xl transition-all">
-        <h2 className="text-3xl font-bold mb-8 text-blue-600 dark:text-blue-400 text-center">
+    <div className="bg-white border border-gray-200 rounded-lg p-8 w-full max-w-2xl">
+        <h2 className="text-2xl font-medium mb-8 text-gray-900 text-center">
             Code Metrics Analyzer
         </h2>
 
-        <form onSubmit={handleSubmit} className="space-y-6">
+        <form onSubmit={handleSubmit} className="space-y-5">
             <div>
-                <label className="block text-gray-700 dark:text-gray-300 font-semibold mb-2">
+                <label className="block text-gray-700 font-medium mb-2 text-sm">
                     Project Directory
                 </label>
                 <input
@@ -142,7 +142,7 @@ return (
                     value={projectDir}
                     onChange={(e) => setProjectDir(e.target.value)}
                     placeholder="Complete path to your project"
-                    className="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 dark:bg-gray-700 dark:text-gray-100"
+                    className="w-full p-2.5 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-gray-400 focus:border-gray-400 text-sm"
                 />
             </div>
 
@@ -150,24 +150,24 @@ return (
                 <button
                     type="button"
                     onClick={handleDirPick}
-                    className="bg-blue-500 hover:bg-blue-600 text-white py-2 px-3 rounded"
+                    className="bg-gray-900 hover:bg-gray-800 text-white py-2 px-4 rounded text-sm font-medium transition-colors"
                 >
                     Choose Folder
                 </button>
 
-                <div className="text-sm text-gray-600 dark:text-gray-300 flex-1">
+                <div className="text-sm text-gray-600 flex-1">
                     {selectedFiles.length > 0 ? (
                         <div>
                             {selectedFolder && (
                                 <div className="mb-1 font-medium">Selected folder: {selectedFolder}</div>
                             )}
                             <div className="flex items-center gap-2 mb-2">
-                                <button type="button" onClick={selectAll} className="text-sm bg-blue-100 hover:bg-blue-200 text-blue-700 py-1 px-2 rounded">Select all</button>
-                                <button type="button" onClick={deselectAll} className="text-sm bg-gray-100 hover:bg-gray-200 text-gray-700 py-1 px-2 rounded">Deselect</button>
-                                <button type="button" onClick={removeSelected} className="text-sm bg-red-100 hover:bg-red-200 text-red-700 py-1 px-2 rounded">Remove selected</button>
-                                <button type="button" onClick={removeFolder} disabled={!selectedFolder} className="text-sm bg-red-50 hover:bg-red-100 text-red-600 py-1 px-2 rounded disabled:opacity-50">Remove folder</button>
+                                <button type="button" onClick={selectAll} className="text-xs bg-gray-100 hover:bg-gray-200 text-gray-700 py-1 px-2 rounded transition-colors">Select all</button>
+                                <button type="button" onClick={deselectAll} className="text-xs bg-gray-100 hover:bg-gray-200 text-gray-700 py-1 px-2 rounded">Deselect</button>
+                                <button type="button" onClick={removeSelected} className="text-xs bg-gray-100 hover:bg-gray-200 text-gray-700 py-1 px-2 rounded">Remove selected</button>
+                                <button type="button" onClick={removeFolder} disabled={!selectedFolder} className="text-xs bg-gray-100 hover:bg-gray-200 text-gray-700 py-1 px-2 rounded disabled:opacity-50">Remove folder</button>
                             </div>
-                            <div className="max-h-40 overflow-auto bg-white dark:bg-gray-800  flex-wrap p-2 rounded">
+                            <div className="max-h-40 overflow-auto bg-gray-50 border border-gray-200 flex-wrap p-2 rounded text-xs">
                                 <ul className="text-sm list-inside">
                                     {selectedFiles.map((file, i) => {
                                         const id = idOf(file);
@@ -208,57 +208,57 @@ return (
                 <button
                     type="button"
                     onClick={clearSelection}
-                    className="ml-3 bg-red-100 hover:bg-red-200 dark:bg-red-800 dark:hover:bg-red-700 text-red-700 dark:text-red-200 py-2 px-3 rounded"
+                    className="ml-3 bg-gray-100 hover:bg-gray-200 text-gray-700 py-2 px-3 rounded text-sm font-medium transition-colors"
                 >
                     Clear Selection
                 </button>
             </div>
 
             <div>
-                <label className="block text-gray-700 dark:text-gray-300 font-semibold mb-2">
+                <label className="block text-gray-700 font-medium mb-2 text-sm">
                     Ignore Folders
                 </label>
                 <input
                     type="text"
                     value={ignoreDirs}
                     onChange={(e) => setIgnoreDirs(e.target.value)}
-                    className="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 dark:bg-gray-700 dark:text-gray-100"
+                    className="w-full p-2.5 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-gray-400 focus:border-gray-400 text-sm"
                 />
             </div>
 
             <div>
-                <label className="block text-gray-700 dark:text-gray-300 font-semibold mb-2">
+                <label className="block text-gray-700 font-medium mb-2 text-sm">
                     Output Directory
                 </label>
                 <input
                     type="text"
                     value={outputDir}
                     onChange={(e) => setOutputDir(e.target.value)}
-                    className="w-full p-3 border border-gray-300 dark:border-gray-700 rounded-lg focus:ring-2 focus:ring-blue-500 dark:bg-gray-700 dark:text-gray-100"
+                    className="w-full p-2.5 border border-gray-300 rounded focus:outline-none focus:ring-1 focus:ring-gray-400 focus:border-gray-400 text-sm"
                 />
             </div>
 
             <button
                 type="submit"
                 disabled={loading}
-                className="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 rounded-lg transition-all shadow-md hover:shadow-lg disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full bg-gray-900 hover:bg-gray-800 text-white font-medium py-2.5 px-4 rounded transition-colors disabled:opacity-50 disabled:cursor-not-allowed text-sm"
             >
                 {loading ? "Analyzing..." : "Run Analysis"}
             </button>
         </form>
 
         {error && (
-            <p className="mt-6 text-red-600 dark:text-red-400 font-semibold text-center">{error}</p>
+            <p className="mt-6 text-red-600 font-medium text-center text-sm">{error}</p>
         )}
 
         {result && (
-            <div className="mt-8 bg-gray-100 dark:bg-gray-700 p-5 rounded-lg shadow-inner text-left">
-                <h3 className="text-lg font-semibold mb-3 text-blue-700 dark:text-blue-300">
+            <div className="mt-8 bg-gray-50 p-5 rounded border border-gray-200 text-left">
+                <h3 className="text-base font-medium mb-3 text-gray-900">
                     Analysis Complete
                 </h3>
 
-                <p className="font-medium mb-2">Reports saved to:</p>
-                <pre className="bg-white dark:bg-gray-600 rounded p-2 text-sm overflow-auto">
+                <p className="font-medium mb-2 text-sm text-gray-700">Reports saved to:</p>
+                <pre className="bg-white border border-gray-200 rounded p-2 text-xs overflow-auto text-gray-600">
                     {getReportPath()}
                 </pre>
             </div>

@@ -2,12 +2,12 @@ import React from "react";
 
 const commingsoon = () => {
   return (
-    <div className="min-h-screen bg-linear-to-br from-gray-50 via-white to-gray-200 dark:from-gray-900 dark:via-gray-800 dark:to-gray-900 transition-all">
-      <header className="text-center py-8">
-        <h1 className="text-4xl font-bold text-gray-900 dark:text-gray-100">
+    <div className="min-h-screen bg-white">
+      <header className="text-center py-12">
+        <h1 className="text-3xl font-semibold text-gray-900">
           KJ-QMT
         </h1>
-        <p className="text-gray-600 dark:text-gray-400 mt-2">
+        <p className="text-gray-600 mt-3 text-sm">
           This feature is under development
         </p>
       </header>
