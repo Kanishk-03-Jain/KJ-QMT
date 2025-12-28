@@ -1,5 +1,7 @@
 # KJ-QMT - Multi-Language Software Quality Metrics Analyzer
 
+github link: https://github.com/Kanishk-03-Jain/KJ-QMT
+
 ![Version](https://img.shields.io/badge/version-2.0.0-blue.svg)
 ![Python](https://img.shields.io/badge/python-3.8+-green.svg)
 ![React](https://img.shields.io/badge/react-19.1.1-blue.svg)
